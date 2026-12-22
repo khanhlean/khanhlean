@@ -12,30 +12,27 @@
   </p>
 </div>
 
----
+I build and run **Odoo ERP systems** for multi-company businesses, and put **AI agents** to work inside them with tests, evals and guardrails. I own systems from requirements to production: backend, infrastructure and security.
 
-I am a **Software Engineer** specializing in **Odoo ERP systems**, **applied AI integration**, and **Linux / DevOps infrastructure**.
+Most of that work is private. These are the tools I can share:
 
-Most of my day-to-day work lives in private production systems — owning enterprise projects end-to-end from domain analysis and system design to backend engineering, network/security operations, and practical AI tooling.
+### Featured projects
 
-### What I Build & Operate
+**[Agent-Team-Skills](https://github.com/khanhlean/Agent-Team-Skills)** · `AI agents` `Python`
+Runs one task through AI agents from different vendors (Claude Code, Codex, Antigravity), so no model approves its own work. Includes blind scoring and a leaderboard to choose models by data. Zero dependencies.
 
-| Domain | Scope & Stack |
+**[Ops-Kit](https://github.com/khanhlean/Ops-Kit)** · `Linux` `DevOps` `Python`
+Server maintenance as code: one YAML file per host, built into a single reproducible artifact. Preview before every cleanup, atomic upgrade and rollback, drift detection.
+
+**[Odoo-Agent-Kit](https://github.com/khanhlean/Odoo-Agent-Kit)** · `Odoo 19` `PostgreSQL` `OWL`
+In-browser debug HUD that shows SQL counts, request timings and likely N+1 queries while you use Odoo. Next: an MCP server and a benchmark that measures how well agents fix real Odoo bugs.
+
+### What I work with
+
+| Area | Stack |
 | :--- | :--- |
-| **Odoo ERP & Backend** | Odoo (v17–v19), OWL, Python, PostgreSQL, ORM performance tuning, API & third-party integrations, technical architecture |
-| **Infrastructure & Security** | Linux server administration, Docker, CI/CD pipelines, multi-site VPN & networking, security hardening, monitoring |
-| **Applied AI Systems** | MCP servers, agentic developer workflows, RAG & internal knowledge systems, practical LLM integration for business operations |
+| **ERP & backend** | Odoo 17–19, Python, PostgreSQL, OWL, API integrations |
+| **Applied AI** | MCP servers, agent workflows, RAG, evals, guardrails |
+| **Infrastructure** | Linux, Docker, CI/CD, VPN and networking, Grafana monitoring |
 
-### Selected Public Repositories
-
-| Repository | Focus | Summary |
-| :--- | :--- | :--- |
-| [codex-antigravity-mcp-plugin](https://github.com/khanhlean/codex-antigravity-mcp-plugin) | `AI / MCP` | MCP server and bridge enabling Codex to delegate tasks to Google Antigravity CLI |
-| [Odoo-Devtool](https://github.com/khanhlean/Odoo-Devtool) | `Odoo / DX` | Developer productivity tooling for day-to-day Odoo engineering workflows |
-| [odoo-ci](https://github.com/khanhlean/odoo-ci) | `DevOps / CI` | Containerized CI setup for running automated Odoo / OCA test suites |
-
-### Currently Focusing On
-
-- Designing maintainable **Odoo ERP architectures** for multi-company enterprise operations.
-- Building **MCP servers** and **agentic workflows** that connect LLMs safely to real ERP and internal knowledge systems.
-- Standardizing **DevOps, CI/CD, and security baselines** across self-hosted Linux and multi-site infrastructure.
+Interested in ERP & AI solutions engineering. The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/leankhanh/).
