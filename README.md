@@ -12,7 +12,7 @@
   </p>
 </div>
 
-I build and run **Odoo ERP systems** for multi-company businesses, and put **AI agents** to work inside them with tests, evals and guardrails. I own systems from requirements to production: backend, infrastructure and security.
+I put **AI agents and automation** to work inside business systems, with tests, evals and guardrails. I also build and run the **Odoo ERP systems** behind them, and own the work from requirements to production: backend, infrastructure and security.
 
 Most of that work is private. These are the tools I can share:
 
