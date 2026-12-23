@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-    <img alt="Le An Khanh — Software Engineer · Applied AI &amp; ERP Systems" src="./assets/banner-light.svg" width="100%">
+    <img alt="Le An Khanh — AI &amp; Automation Engineer for Business Operations" src="./assets/banner-light.svg" width="100%">
   </picture>
 
   <p>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1584" height="396" viewBox="0 0 1584 396" role="img" aria-label="AI &amp; Automation for Business Operations">
+  <!-- LinkedIn 4:1 cover. Keep x &lt; 470 clear (profile photo) and the top-right corner clear (edit button). -->
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#131F35"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#334155" stroke-width="0.7" opacity="0.35"/>
+    </pattern>
+  </defs>
+
+  <rect width="1584" height="396" fill="url(#bg)"/>
+  <rect x="1044" width="540" height="396" fill="url(#grid)"/>
+
+  <!-- Message -->
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+    <rect x="484" y="98" width="56" height="5" rx="2.5" fill="url(#accent)"/>
+    <text x="484" y="166" font-size="46" font-weight="800" fill="#F8FAFC">AI &amp; Automation</text>
+    <text x="484" y="226" font-size="46" font-weight="800" fill="#F8FAFC">for Business Operations</text>
+    <text x="484" y="280" font-size="25" fill="#A8B5C8">AI Agents &amp; MCP · Automation · ERP Integration</text>
+  </g>
+
+  <!-- Architecture -->
+  <g transform="translate(1100, 72)" font-family="Consolas, ui-monospace, SFMono-Regular, Menlo, Monaco, 'Liberation Mono', monospace">
+    <path d="M170 64 V94" stroke="#38BDF8" stroke-width="2" stroke-dasharray="5 5"/>
+    <path d="M170 158 V188" stroke="#818CF8" stroke-width="2" stroke-dasharray="5 5"/>
+
+    <rect width="340" height="64" rx="13" fill="#13223A" stroke="#38BDF8" stroke-width="2"/>
+    <circle cx="28" cy="32" r="6" fill="#38BDF8"/>
+    <text x="48" y="39" font-size="20" font-weight="700" fill="#F8FAFC">AI AGENTS &amp; MCP</text>
+    <text x="318" y="38" text-anchor="end" font-size="16" fill="#38BDF8">CORE</text>
+
+    <rect y="94" width="340" height="64" rx="13" fill="#111C31" stroke="#26354D" stroke-width="1.8"/>
+    <circle cx="28" cy="126" r="6" fill="#818CF8"/>
+    <text x="48" y="133" font-size="20" font-weight="700" fill="#F1F5F9">BUSINESS AUTOMATION</text>
+    <text x="318" y="132" text-anchor="end" font-size="16" fill="#94A3B8">FLOW</text>
+
+    <rect y="188" width="340" height="64" rx="13" fill="#111C31" stroke="#26354D" stroke-width="1.8"/>
+    <circle cx="28" cy="220" r="6" fill="#2DD4BF"/>
+    <text x="48" y="227" font-size="20" font-weight="700" fill="#F1F5F9">ERP &amp; PYTHON</text>
+    <text x="318" y="226" text-anchor="end" font-size="16" fill="#94A3B8">BASE</text>
+  </g>
+</svg>
